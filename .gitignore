@@ -24,3 +24,6 @@ source/operations/monitoring/*.md
 source/includes/common-metrics-*.md
 *.inv
 minio
+.code-review-graph/
+graphify-out/
+*.log
