@@ -29,23 +29,20 @@ This repository is actively maintained under `@lgcorzo` as a critical pillar of 
    - Continuous security posture with zero-CVE SLAs enforced through automated daily vulnerability scanning (`Trivy`, `CodeQL`, `govulncheck`).
 
 4. **Ecosystem Interoperability:**
-   - Seamless cross-reference integration across all 38 repositories in the `@lgcorzo` sovereign ecosystem (MinIO Server, MC CLI, KES, Operator, DirectPV, Console, SIMD libraries, and client SDKs).
+   - Seamless cross-reference integration across the `@lgcorzo` Sovereign Storage & Dark Gravity ecosystem (MinIO Server, MC CLI, KES, Operator, DirectPV, Console, SIMD libraries, and client SDKs).
 
 ---
 
-## Sovereign Ecosystem Architecture & Repositories (38 Repositories)
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-> - For full repository matrix, live release tags, Dependabot status, and cluster deployment specs, see **[SOVEREIGN_ECOSYSTEM_STATUS.md](SOVEREIGN_ECOSYSTEM_STATUS.md)**.
-> - For the architectural decoupling roadmap and Go module independence strategy, see **[SOVEREIGN_GO_MODULE_DECOUPLING_PLAN.md](SOVEREIGN_GO_MODULE_DECOUPLING_PLAN.md)**.
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
 
-The following table summarizes the 38 interconnected repositories maintained under the `@lgcorzo` sovereign umbrella:
-
-| Tier | Component Type | Repositories | Role in Dark Gravity Factory |
-|:---|:---|:---|:---|
-| **Tier 1** | **Core Storage & Infrastructure** | `minio`, `mc`, `operator`, `kes`, `console`, `directpv`, `warp`, `sidekick`, `certgen`, `dperf` | High-throughput object storage, K8s orchestration, cryptographic KMS, web console, bare-metal storage provisioning, and performance benchmarking. |
-| **Tier 2** | **Crypto & SIMD Acceleration** | `sha256-simd`, `md5-simd`, `blake2b-simd`, `simdjson-go`, `highwayhash`, `crc64nvme`, `sio`, `asm2plan9s` | Hardware-accelerated cryptographic primitives, SIMD JSON parsing, and streaming encryption for maximum throughput. |
-| **Tier 3** | **SDKs & Core Client Libraries** | `minio-go`, `madmin-go`, `kms-go`, `pkg`, `cli`, `colorjson`, `csvparser`, `dnscache`, `filepath`, `mtls`, `multipart-debug`, `mux`, `pkger`, `selfupdate`, `websocket`, `xxml`, `zipindex` | Multi-language SDKs, administrative management APIs, KMS protocols, and low-level utility libraries for sovereign services. |
-| **Tier 4** | **Testing & Documentation** | `mint`, `docs`, `minio-cf` | Automated integration testing suites, Sphinx/Markdown documentation engines, and cloud template configurations. |
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 ---
 
